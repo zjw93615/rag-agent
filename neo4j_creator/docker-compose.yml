@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  neo4j-movies:
+    image: neo4j:5.15.0-community
+    container_name: neo4j-movies
+    ports:
+      # HTTP 浏览器界面: 原7474 → 新7475
+      - "7475:7474"
+      # Bolt 协议端口: 原7687 → 新7688
+      - "7688:7687"
+    environment:
+      # 设置密码（必须修改）
+      - NEO4J_AUTH=neo4j/your_password_here
+      # 启用 APOC 插件（电影数据导入需要）
+      - NEO4J_PLUGINS=["apoc"]
+      # 内存配置（根据你的机器调整）
+      - NEO4J_dbms_memory_heap_initial__size=512m
+      - NEO4J_dbms_memory_heap_max__size=2G
+    volumes:
+      # 数据持久化到本地目录
+      - ./neo4j/data:/data
+      - ./neo4j/logs:/logs
+      - ./neo4j/import:/var/lib/neo4j/import
+      - ./neo4j/plugins:/plugins
+    restart: unless-stopped
+    networks:
+      - neo4j-network
+
+networks:
+  neo4j-network:
+    driver: bridge

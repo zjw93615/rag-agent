@@ -1,0 +1,143 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+**/.env
+neo4j_creator/.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+!movie-data/movies.db  # 允许提交 movies.db
+
+# Neo4j
+neo4j/data/
+neo4j/logs/
+neo4j/import/
+neo4j/plugins/
+neo4j_creator/neo4j/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Secrets
+*.pem
+*.key
+secrets/
+config.local.yml
+config.local.yaml
+
+# Credentials
+*credentials*
+*secret*
+*password*
+*token*
+
+# Logs
+*.log
+logs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Movie Data (Large Files)
+movie-data/archive/
+# movie-data/*.db  # 允许提交 movies.db
+movie-data/*.zip
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Milvus
+volumes/
+milvus_creator/volumes/
+
+# Cache
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# Distribution / packaging
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+*.cover
+.hypothesis/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# PyBuilder
+.pybuilder/
+target/

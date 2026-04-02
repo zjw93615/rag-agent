@@ -1,0 +1,11 @@
+# 电影数据处理依赖
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# AI API 调用
+openai>=1.0.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
